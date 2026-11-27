@@ -38,10 +38,14 @@ pub enum Style {
     Pet,
     /// A bent-wire paperclip in sunglasses, vibe coding.
     Paperclip,
+    /// A cannon firing bullets upward at robots, one per agent.
+    Blaster,
+    /// A scope tracking a walking robot, then the shot.
+    Scope,
 }
 
 impl Style {
-    pub const ALL: [Style; 21] = [
+    pub const ALL: [Style; 23] = [
         Style::Fire,
         Style::Hamster,
         Style::Duck,
@@ -63,6 +67,8 @@ impl Style {
         Style::Receipt,
         Style::Pet,
         Style::Paperclip,
+        Style::Blaster,
+        Style::Scope,
     ];
 }
 

@@ -64,6 +64,8 @@ pub enum AnimationStyle {
     Receipt,
     Pet,
     Paperclip,
+    Blaster,
+    Scope,
 }
 
 /// How sharp and smooth the animated scenes are (canvas size and frame rate). Memory stays tiny at every level.

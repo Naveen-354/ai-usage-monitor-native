@@ -130,6 +130,8 @@ pub enum AnimationStyle {
     Receipt,
     Pet,
     Paperclip,
+    Blaster,
+    Scope,
 }
 
 /// How sharp and smooth the animated scenes are.

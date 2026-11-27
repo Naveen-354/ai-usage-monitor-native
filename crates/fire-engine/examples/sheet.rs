@@ -33,6 +33,8 @@ fn style_of(name: &str) -> Style {
         "receipt" => Style::Receipt,
         "pet" => Style::Pet,
         "paperclip" => Style::Paperclip,
+        "blaster" => Style::Blaster,
+        "scope" => Style::Scope,
         other => panic!("unknown style {other}"),
     }
 }

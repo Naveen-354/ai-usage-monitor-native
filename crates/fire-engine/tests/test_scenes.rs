@@ -213,6 +213,8 @@ fn the_data_scenes_draw_the_days_numbers() {
         }
         // the equalizer has one bar per agent, in that agent's colour
         assert_ne!(paint(Style::Equalizer, mode, agents(2)), paint(Style::Equalizer, mode, agents(6)), "equalizer {mode:?}: the agents are not drawn");
+        // the blaster has one bot per agent
+        assert_ne!(paint(Style::Blaster, mode, agents(2)), paint(Style::Blaster, mode, agents(6)), "blaster {mode:?}: the agents are not drawn");
         let mut recoloured = agents(4);
         recoloured.agents[0].col = fire_engine::canvas::pal::RED;
         assert_ne!(paint(Style::Equalizer, mode, agents(4)), paint(Style::Equalizer, mode, recoloured), "equalizer {mode:?}: the agent colours are not drawn");
@@ -237,7 +239,7 @@ fn the_pulse_follows_the_recent_surges() {
         }
         frame(a.as_mut())
     };
-    for style in [Style::Heartbeat, Style::Receipt] {
+    for style in [Style::Heartbeat, Style::Receipt, Style::Blaster] {
         assert_ne!(run(style, 0), run(style, 3), "{style:?} ignores the token rate");
     }
 }

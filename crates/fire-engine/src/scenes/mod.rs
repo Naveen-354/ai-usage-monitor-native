@@ -3,6 +3,7 @@
 use crate::animation::Style;
 use crate::scene::Scene;
 
+pub mod blaster;
 pub mod cat;
 pub mod chicken;
 pub mod duck;
@@ -17,6 +18,7 @@ pub mod paperclip;
 pub mod pet;
 pub mod pig;
 pub mod receipt;
+pub mod scope;
 pub mod shoggoth;
 pub mod slots;
 pub mod snail;
@@ -48,5 +50,7 @@ pub fn make(style: Style) -> Option<Box<dyn Scene>> {
         Style::Receipt => Box::new(receipt::Receipt::new()),
         Style::Pet => Box::new(pet::Pet::new()),
         Style::Paperclip => Box::new(paperclip::Paperclip::new()),
+        Style::Blaster => Box::new(blaster::Blaster::new()),
+        Style::Scope => Box::new(scope::Scope::new()),
     })
 }
